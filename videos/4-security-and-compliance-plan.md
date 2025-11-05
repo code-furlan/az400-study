@@ -1,0 +1,1 @@
+[Video](https://learn.microsoft.com/en-us/shows/exam-readiness-zone/preparing-for-az-400-develop-a-security-and-compliance-plan)
